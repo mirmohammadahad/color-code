@@ -1,0 +1,51 @@
+body {
+    background-color: rgb(150, 111, 111);
+    min-height: 100vh;
+    margin: 0;
+}
+
+section {
+    text-align: center;
+}
+
+.btn-wrapper {
+    display: flex;
+    justify-content: center; /* Horizontal center */
+    align-items: center;     /* Vertical center */
+    gap: 15px;               /* Button গুলোর মধ্যে দূরত্ব */
+    margin: 0 auto;          /* Wrapper কে horizontally center করতে */
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#myButton{
+    background-color:#5C91E5;
+}
+
+#myButton2{
+    background-color:#FFFF00;
+}
+
+/* code display */
+.copyCode{
+    font-size: 1.4rem;
+    width: 60%;
+    margin: 20px auto;
+    line-height: 1.4;
+    letter-spacing: 0.2px;
+    border-left: 3px solid #fff;
+    background-color: rgba(189,189,189,0.1);
+    padding: 15px 8px 15px 17px;
+    border-radius: 15px;
+}
+
+
+
+
